@@ -1,0 +1,26 @@
+[{
+    "TCID":"001",
+     "uname" : "standard_user",
+     "pwd":"secret_sauce",
+     "invaliduname":"ueyhbci",
+     "invalidpwd":"hbacubh",
+     "myproduct":"Test.allTheThings() T-Shirt (Red)",
+     "firstName":"vishnu",
+     "lastName":"priya",
+     "postalCode":"695002"
+
+},
+{
+    "TCID":"002",
+     "uname" : "standard_user",
+     "pwd":"secret_sauce",
+     "invaliduname":"ueyhbci",
+     "invalidpwd":"hbacubh",
+     "myproduct":"Sauce Labs Backpack",
+     "firstName":"jishya",
+     "lastName":"rani",
+     "postalCode":"695003"
+
+}
+
+]

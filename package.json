@@ -1,0 +1,39 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "testrun": "npx playwright test",
+    "testheaded": "npx playwright test--headed",
+    "config1test": "npx playwright test --config=playwright.config1.js",
+    "webkit": "npx playwright test --config=playwright.config1.js --project=webkit_project",
+    "firefox": "npm run config1test -- --project=firefox_project",
+    "chromium": "npx playwright test -- --project=chromium",
+    "ui": "npx playwright test --ui",
+    "debugMode": "npx playwright test --debug",
+    "file_tag": "npx playwright test --grep @file",
+    "login_tag": "npx playwright test --grep @login",
+    "multiple_tag": "npx playwright test --grep '@file|@login'",
+    "inverse_tag": "npx playwright test --grep-invert '@file'",
+    "allure_install": "npm install -D allure-playwright allure-commandline",
+    "allre_generate": "npx allure generate allure-results --clean -o allure-report",
+    "allure_open": "npx allure open allure-report",
+    "allure_removedir": "rmdir /s /q allure-results & npx playwright test",
+    "allure_openreport": "npx allure serve allure-results"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.5",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
